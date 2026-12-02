@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-02T01:11:33.914Z",
+  "updatedAt": "2026-12-02T17:13:26.853Z",
   "banks": [
     {
       "id": "taishin",
@@ -3370,14 +3370,14 @@
               "targetType": "general",
               "pct": 1,
               "validFrom": "2026-01-01",
-              "validUntil": "2026-12-31",
+              "validUntil": "2027-06-30",
               "note": "街口幣回饋（1元街口幣=新臺幣1元）；一般消費回饋無上限，不限交易形式（4大超商/Apple媒體服務限街口支付綁定始享）"
             },
             {
               "targetType": "general",
               "pct": 0.15,
               "validFrom": "2026-01-01",
-              "validUntil": "2026-12-31",
+              "validUntil": "2027-06-30",
               "note": "街口幣回饋（1元街口幣=新臺幣1元）；街口APP繳費（水電瓦斯/電信/稅費/保費/學雜費等）基本回饋，無上限"
             },
             {
@@ -3385,7 +3385,7 @@
               "targetType": "merchant",
               "pct": 2,
               "validFrom": "2026-01-01",
-              "validUntil": "2026-12-31",
+              "validUntil": "2027-06-30",
               "note": "街口幣回饋（1元街口幣=新臺幣1元）；精選通路【旅遊】限使用街口支付綁街口聯名卡付款；一般消費1%+精選加碼1%，另享免1.5%海外交易手續費（來源：https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/future/67e63e69-defd-11f0-b50f-0050568c09e3）"
             },
             {
@@ -3393,7 +3393,7 @@
               "targetType": "country",
               "pct": 3.5,
               "validFrom": "2026-01-01",
-              "validUntil": "2026-12-31",
+              "validUntil": "2027-06-30",
               "cap": "精選消費加碼合計每月上限NT$10,000街口幣",
               "note": "街口幣回饋（1元街口幣=新臺幣1元）；精選通路【旅遊】，一般消費1%+精選加碼2.5%（來源：https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/future/67e63e69-defd-11f0-b50f-0050568c09e3）"
             },
@@ -3402,7 +3402,7 @@
               "targetType": "merchant",
               "pct": 3.5,
               "validFrom": "2026-01-01",
-              "validUntil": "2026-12-31",
+              "validUntil": "2027-06-30",
               "cap": "精選消費加碼合計每月上限NT$10,000街口幣",
               "note": "街口幣回饋（1元街口幣=新臺幣1元）；精選通路【旅遊】，一般消費1%+精選加碼2.5%（來源：https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/future/67e63e69-defd-11f0-b50f-0050568c09e3）"
             },
@@ -3411,7 +3411,7 @@
               "targetType": "merchant",
               "pct": 3.5,
               "validFrom": "2026-01-01",
-              "validUntil": "2026-12-31",
+              "validUntil": "2027-06-30",
               "cap": "精選消費加碼合計每月上限NT$10,000街口幣",
               "note": "街口幣回饋（1元街口幣=新臺幣1元）；精選通路【旅遊】，一般消費1%+精選加碼2.5%（來源：https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/future/67e63e69-defd-11f0-b50f-0050568c09e3）"
             },
@@ -3420,7 +3420,7 @@
               "targetType": "merchant",
               "pct": 3.5,
               "validFrom": "2026-01-01",
-              "validUntil": "2026-12-31",
+              "validUntil": "2027-06-30",
               "cap": "精選消費加碼合計每月上限NT$10,000街口幣",
               "note": "街口幣回饋（1元街口幣=新臺幣1元）；精選通路【旅遊】，一般消費1%+精選加碼2.5%（來源：https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/future/67e63e69-defd-11f0-b50f-0050568c09e3）"
             },
@@ -3429,7 +3429,7 @@
               "targetType": "merchant",
               "pct": 3.5,
               "validFrom": "2026-01-01",
-              "validUntil": "2026-12-31",
+              "validUntil": "2027-06-30",
               "cap": "精選消費加碼合計每月上限NT$10,000街口幣",
               "note": "街口幣回饋（1元街口幣=新臺幣1元）；精選通路【旅遊】，一般消費1%+精選加碼2.5%（來源：https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/future/67e63e69-defd-11f0-b50f-0050568c09e3）"
             },
@@ -3438,7 +3438,7 @@
               "targetType": "merchant",
               "pct": 3.5,
               "validFrom": "2026-01-01",
-              "validUntil": "2026-12-31",
+              "validUntil": "2027-06-30",
               "cap": "精選消費加碼合計每月上限NT$10,000街口幣",
               "note": "街口幣回饋（1元街口幣=新臺幣1元）；精選通路【旅遊】，一般消費1%+精選加碼2.5%（來源：https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/future/67e63e69-defd-11f0-b50f-0050568c09e3）"
             },
@@ -3447,7 +3447,7 @@
               "targetType": "merchant",
               "pct": 3.5,
               "validFrom": "2026-01-01",
-              "validUntil": "2026-12-31",
+              "validUntil": "2027-06-30",
               "cap": "精選消費加碼合計每月上限NT$10,000街口幣",
               "note": "街口幣回饋（1元街口幣=新臺幣1元）；精選通路【旅遊】，一般消費1%+精選加碼2.5%（來源：https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/future/67e63e69-defd-11f0-b50f-0050568c09e3）"
             },
@@ -3456,7 +3456,7 @@
               "targetType": "merchant",
               "pct": 3.5,
               "validFrom": "2026-01-01",
-              "validUntil": "2026-12-31",
+              "validUntil": "2027-06-30",
               "cap": "精選消費加碼合計每月上限NT$10,000街口幣",
               "note": "街口幣回饋（1元街口幣=新臺幣1元）；精選通路【旅遊】，一般消費1%+精選加碼2.5%（來源：https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/future/67e63e69-defd-11f0-b50f-0050568c09e3）"
             },
@@ -3465,7 +3465,7 @@
               "targetType": "merchant",
               "pct": 3.5,
               "validFrom": "2026-01-01",
-              "validUntil": "2026-12-31",
+              "validUntil": "2027-06-30",
               "cap": "精選消費加碼合計每月上限NT$10,000街口幣",
               "note": "街口幣回饋（1元街口幣=新臺幣1元）；精選通路【交通】，一般消費1%+精選加碼2.5%（來源：https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/future/67e63e69-defd-11f0-b50f-0050568c09e3）"
             },
@@ -3474,7 +3474,7 @@
               "targetType": "merchant",
               "pct": 3.5,
               "validFrom": "2026-01-01",
-              "validUntil": "2026-12-31",
+              "validUntil": "2027-06-30",
               "cap": "精選消費加碼合計每月上限NT$10,000街口幣",
               "note": "街口幣回饋（1元街口幣=新臺幣1元）；精選通路【交通】，一般消費1%+精選加碼2.5%（來源：https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/future/67e63e69-defd-11f0-b50f-0050568c09e3）"
             },
@@ -3483,7 +3483,7 @@
               "targetType": "merchant",
               "pct": 3.5,
               "validFrom": "2026-01-01",
-              "validUntil": "2026-12-31",
+              "validUntil": "2027-06-30",
               "cap": "精選消費加碼合計每月上限NT$10,000街口幣",
               "note": "街口幣回饋（1元街口幣=新臺幣1元）；精選通路【交通】，一般消費1%+精選加碼2.5%（來源：https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/future/67e63e69-defd-11f0-b50f-0050568c09e3）"
             },
@@ -3492,7 +3492,7 @@
               "targetType": "merchant",
               "pct": 3.5,
               "validFrom": "2026-01-01",
-              "validUntil": "2026-12-31",
+              "validUntil": "2027-06-30",
               "cap": "精選消費加碼合計每月上限NT$10,000街口幣",
               "note": "街口幣回饋（1元街口幣=新臺幣1元）；精選通路【交通】，一般消費1%+精選加碼2.5%（來源：https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/future/67e63e69-defd-11f0-b50f-0050568c09e3）"
             },
@@ -3501,7 +3501,7 @@
               "targetType": "merchant",
               "pct": 3.5,
               "validFrom": "2026-01-01",
-              "validUntil": "2026-12-31",
+              "validUntil": "2027-06-30",
               "cap": "精選消費加碼合計每月上限NT$10,000街口幣",
               "note": "街口幣回饋（1元街口幣=新臺幣1元）；精選通路【交通】，一般消費1%+精選加碼2.5%（來源：https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/future/67e63e69-defd-11f0-b50f-0050568c09e3）"
             },
@@ -3510,7 +3510,7 @@
               "targetType": "merchant",
               "pct": 3.5,
               "validFrom": "2026-01-01",
-              "validUntil": "2026-12-31",
+              "validUntil": "2027-06-30",
               "cap": "精選消費加碼合計每月上限NT$10,000街口幣",
               "note": "街口幣回饋（1元街口幣=新臺幣1元）；精選通路【交通】，一般消費1%+精選加碼2.5%（來源：https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/future/67e63e69-defd-11f0-b50f-0050568c09e3）"
             },
@@ -3519,7 +3519,7 @@
               "targetType": "merchant",
               "pct": 3.5,
               "validFrom": "2026-01-01",
-              "validUntil": "2026-12-31",
+              "validUntil": "2027-06-30",
               "cap": "精選消費加碼合計每月上限NT$10,000街口幣",
               "note": "街口幣回饋（1元街口幣=新臺幣1元）；精選通路【交通】，一般消費1%+精選加碼2.5%（來源：https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/future/67e63e69-defd-11f0-b50f-0050568c09e3）"
             },
@@ -3528,7 +3528,7 @@
               "targetType": "merchant",
               "pct": 3.5,
               "validFrom": "2026-01-01",
-              "validUntil": "2026-12-31",
+              "validUntil": "2027-06-30",
               "cap": "精選消費加碼合計每月上限NT$10,000街口幣",
               "note": "街口幣回饋（1元街口幣=新臺幣1元）；精選通路【百貨】，一般消費1%+精選加碼2.5%（來源：https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/future/67e63e69-defd-11f0-b50f-0050568c09e3）"
             },
@@ -3537,7 +3537,7 @@
               "targetType": "merchant",
               "pct": 3.5,
               "validFrom": "2026-01-01",
-              "validUntil": "2026-12-31",
+              "validUntil": "2027-06-30",
               "cap": "精選消費加碼合計每月上限NT$10,000街口幣",
               "note": "街口幣回饋（1元街口幣=新臺幣1元）；精選通路【百貨】，一般消費1%+精選加碼2.5%（來源：https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/future/67e63e69-defd-11f0-b50f-0050568c09e3）"
             },
@@ -3546,7 +3546,7 @@
               "targetType": "merchant",
               "pct": 3.5,
               "validFrom": "2026-01-01",
-              "validUntil": "2026-12-31",
+              "validUntil": "2027-06-30",
               "cap": "精選消費加碼合計每月上限NT$10,000街口幣",
               "note": "街口幣回饋（1元街口幣=新臺幣1元）；精選通路【百貨】，一般消費1%+精選加碼2.5%（來源：https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/future/67e63e69-defd-11f0-b50f-0050568c09e3）"
             },
@@ -3555,7 +3555,7 @@
               "targetType": "merchant",
               "pct": 3.5,
               "validFrom": "2026-01-01",
-              "validUntil": "2026-12-31",
+              "validUntil": "2027-06-30",
               "cap": "精選消費加碼合計每月上限NT$10,000街口幣",
               "note": "街口幣回饋（1元街口幣=新臺幣1元）；精選通路【百貨】，一般消費1%+精選加碼2.5%（來源：https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/future/67e63e69-defd-11f0-b50f-0050568c09e3）"
             },
@@ -3564,7 +3564,7 @@
               "targetType": "merchant",
               "pct": 3.5,
               "validFrom": "2026-01-01",
-              "validUntil": "2026-12-31",
+              "validUntil": "2027-06-30",
               "cap": "精選消費加碼合計每月上限NT$10,000街口幣",
               "note": "街口幣回饋（1元街口幣=新臺幣1元）；精選通路【百貨】，一般消費1%+精選加碼2.5%（來源：https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/future/67e63e69-defd-11f0-b50f-0050568c09e3）"
             },
@@ -3573,7 +3573,7 @@
               "targetType": "merchant",
               "pct": 3.5,
               "validFrom": "2026-01-01",
-              "validUntil": "2026-12-31",
+              "validUntil": "2027-06-30",
               "cap": "精選消費加碼合計每月上限NT$10,000街口幣",
               "note": "街口幣回饋（1元街口幣=新臺幣1元）；精選通路【日常】，一般消費1%+精選加碼2.5%（來源：https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/future/67e63e69-defd-11f0-b50f-0050568c09e3）"
             },
@@ -3582,7 +3582,7 @@
               "targetType": "merchant",
               "pct": 3.5,
               "validFrom": "2026-01-01",
-              "validUntil": "2026-12-31",
+              "validUntil": "2027-06-30",
               "cap": "精選消費加碼合計每月上限NT$10,000街口幣",
               "note": "街口幣回饋（1元街口幣=新臺幣1元）；精選通路【日常】，一般消費1%+精選加碼2.5%（來源：https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/future/67e63e69-defd-11f0-b50f-0050568c09e3）"
             },
@@ -3591,7 +3591,7 @@
               "targetType": "merchant",
               "pct": 3.5,
               "validFrom": "2026-01-01",
-              "validUntil": "2026-12-31",
+              "validUntil": "2027-06-30",
               "cap": "精選消費加碼合計每月上限NT$10,000街口幣",
               "note": "街口幣回饋（1元街口幣=新臺幣1元）；精選通路【日常】，一般消費1%+精選加碼2.5%（來源：https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/future/67e63e69-defd-11f0-b50f-0050568c09e3）"
             },
@@ -3600,7 +3600,7 @@
               "targetType": "merchant",
               "pct": 3.5,
               "validFrom": "2026-01-01",
-              "validUntil": "2026-12-31",
+              "validUntil": "2027-06-30",
               "cap": "精選消費加碼合計每月上限NT$10,000街口幣",
               "note": "街口幣回饋（1元街口幣=新臺幣1元）；精選通路【外送】，一般消費1%+精選加碼2.5%（來源：https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/future/67e63e69-defd-11f0-b50f-0050568c09e3）"
             },
@@ -3609,7 +3609,7 @@
               "targetType": "merchant",
               "pct": 3.5,
               "validFrom": "2026-01-01",
-              "validUntil": "2026-12-31",
+              "validUntil": "2027-06-30",
               "cap": "精選消費加碼合計每月上限NT$10,000街口幣",
               "note": "街口幣回饋（1元街口幣=新臺幣1元）；精選通路【外送】，一般消費1%+精選加碼2.5%（來源：https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/future/67e63e69-defd-11f0-b50f-0050568c09e3）"
             },
@@ -3618,7 +3618,7 @@
               "targetType": "merchant",
               "pct": 3.5,
               "validFrom": "2026-01-01",
-              "validUntil": "2026-12-31",
+              "validUntil": "2027-06-30",
               "cap": "精選消費加碼合計每月上限NT$10,000街口幣",
               "note": "街口幣回饋（1元街口幣=新臺幣1元）；精選通路【外送】，一般消費1%+精選加碼2.5%（來源：https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/future/67e63e69-defd-11f0-b50f-0050568c09e3）"
             },
@@ -3627,7 +3627,7 @@
               "targetType": "merchant",
               "pct": 3.5,
               "validFrom": "2026-01-01",
-              "validUntil": "2026-12-31",
+              "validUntil": "2027-06-30",
               "cap": "精選消費加碼合計每月上限NT$10,000街口幣",
               "note": "街口幣回饋（1元街口幣=新臺幣1元）；精選通路【美食】，一般消費1%+精選加碼2.5%（來源：https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/future/67e63e69-defd-11f0-b50f-0050568c09e3）"
             },
@@ -3636,7 +3636,7 @@
               "targetType": "merchant",
               "pct": 3.5,
               "validFrom": "2026-01-01",
-              "validUntil": "2026-12-31",
+              "validUntil": "2027-06-30",
               "cap": "精選消費加碼合計每月上限NT$10,000街口幣",
               "note": "街口幣回饋（1元街口幣=新臺幣1元）；精選通路【美食】，一般消費1%+精選加碼2.5%（來源：https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/future/67e63e69-defd-11f0-b50f-0050568c09e3）"
             },
@@ -3645,7 +3645,7 @@
               "targetType": "merchant",
               "pct": 3.5,
               "validFrom": "2026-01-01",
-              "validUntil": "2026-12-31",
+              "validUntil": "2027-06-30",
               "cap": "精選消費加碼合計每月上限NT$10,000街口幣",
               "note": "街口幣回饋（1元街口幣=新臺幣1元）；精選通路【美食】，一般消費1%+精選加碼2.5%（來源：https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/future/67e63e69-defd-11f0-b50f-0050568c09e3）"
             },
@@ -3654,7 +3654,7 @@
               "targetType": "merchant",
               "pct": 3.5,
               "validFrom": "2026-01-01",
-              "validUntil": "2026-12-31",
+              "validUntil": "2027-06-30",
               "cap": "精選消費加碼合計每月上限NT$10,000街口幣",
               "note": "街口幣回饋（1元街口幣=新臺幣1元）；精選通路【美食】，一般消費1%+精選加碼2.5%（來源：https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/future/67e63e69-defd-11f0-b50f-0050568c09e3）"
             },
@@ -3663,7 +3663,7 @@
               "targetType": "merchant",
               "pct": 3.5,
               "validFrom": "2026-01-01",
-              "validUntil": "2026-12-31",
+              "validUntil": "2027-06-30",
               "cap": "精選消費加碼合計每月上限NT$10,000街口幣",
               "note": "街口幣回饋（1元街口幣=新臺幣1元）；精選通路【影城】，一般消費1%+精選加碼2.5%（來源：https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/future/67e63e69-defd-11f0-b50f-0050568c09e3）"
             },
@@ -3672,7 +3672,7 @@
               "targetType": "merchant",
               "pct": 3.5,
               "validFrom": "2026-01-01",
-              "validUntil": "2026-12-31",
+              "validUntil": "2027-06-30",
               "cap": "精選消費加碼合計每月上限NT$10,000街口幣",
               "note": "街口幣回饋（1元街口幣=新臺幣1元）；精選通路【影城】，一般消費1%+精選加碼2.5%（來源：https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/future/67e63e69-defd-11f0-b50f-0050568c09e3）"
             },
@@ -3681,7 +3681,7 @@
               "targetType": "merchant",
               "pct": 3.5,
               "validFrom": "2026-01-01",
-              "validUntil": "2026-12-31",
+              "validUntil": "2027-06-30",
               "cap": "精選消費加碼合計每月上限NT$10,000街口幣",
               "note": "街口幣回饋（1元街口幣=新臺幣1元）；精選通路【影城】，一般消費1%+精選加碼2.5%（來源：https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/future/67e63e69-defd-11f0-b50f-0050568c09e3）"
             },
@@ -3690,7 +3690,7 @@
               "targetType": "merchant",
               "pct": 3.5,
               "validFrom": "2026-01-01",
-              "validUntil": "2026-12-31",
+              "validUntil": "2027-06-30",
               "cap": "精選消費加碼合計每月上限NT$10,000街口幣",
               "note": "街口幣回饋（1元街口幣=新臺幣1元）；精選通路【影城】，一般消費1%+精選加碼2.5%（來源：https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/future/67e63e69-defd-11f0-b50f-0050568c09e3）"
             },
@@ -3699,7 +3699,7 @@
               "targetType": "merchant",
               "pct": 3.5,
               "validFrom": "2026-01-01",
-              "validUntil": "2026-12-31",
+              "validUntil": "2027-06-30",
               "cap": "精選消費加碼合計每月上限NT$10,000街口幣",
               "note": "街口幣回饋（1元街口幣=新臺幣1元）；精選通路【影城】，一般消費1%+精選加碼2.5%（來源：https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/future/67e63e69-defd-11f0-b50f-0050568c09e3）"
             },
@@ -3708,7 +3708,7 @@
               "targetType": "merchant",
               "pct": 3.5,
               "validFrom": "2026-01-01",
-              "validUntil": "2026-12-31",
+              "validUntil": "2027-06-30",
               "cap": "精選消費加碼合計每月上限NT$10,000街口幣",
               "note": "街口幣回饋（1元街口幣=新臺幣1元）；精選通路【Ｋ歌】，一般消費1%+精選加碼2.5%（來源：https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/future/67e63e69-defd-11f0-b50f-0050568c09e3）"
             },
@@ -3717,7 +3717,7 @@
               "targetType": "merchant",
               "pct": 3.5,
               "validFrom": "2026-01-01",
-              "validUntil": "2026-12-31",
+              "validUntil": "2027-06-30",
               "cap": "精選消費加碼合計每月上限NT$10,000街口幣",
               "note": "街口幣回饋（1元街口幣=新臺幣1元）；精選通路【Ｋ歌】，一般消費1%+精選加碼2.5%（來源：https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/future/67e63e69-defd-11f0-b50f-0050568c09e3）"
             },
@@ -3726,7 +3726,7 @@
               "targetType": "merchant",
               "pct": 3.5,
               "validFrom": "2026-01-01",
-              "validUntil": "2026-12-31",
+              "validUntil": "2027-06-30",
               "cap": "精選消費加碼合計每月上限NT$10,000街口幣",
               "note": "街口幣回饋（1元街口幣=新臺幣1元）；精選通路【Ｋ歌】，一般消費1%+精選加碼2.5%（來源：https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/future/67e63e69-defd-11f0-b50f-0050568c09e3）"
             },
@@ -3735,7 +3735,7 @@
               "targetType": "merchant",
               "pct": 3.5,
               "validFrom": "2026-01-01",
-              "validUntil": "2026-12-31",
+              "validUntil": "2027-06-30",
               "cap": "精選消費加碼合計每月上限NT$10,000街口幣",
               "note": "街口幣回饋（1元街口幣=新臺幣1元）；精選通路【Ｋ歌】，一般消費1%+精選加碼2.5%（來源：https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/future/67e63e69-defd-11f0-b50f-0050568c09e3）"
             },
@@ -3744,7 +3744,7 @@
               "targetType": "merchant",
               "pct": 3.5,
               "validFrom": "2026-01-01",
-              "validUntil": "2026-12-31",
+              "validUntil": "2027-06-30",
               "cap": "精選消費加碼合計每月上限NT$10,000街口幣",
               "note": "街口幣回饋（1元街口幣=新臺幣1元）；精選通路【Ｋ歌】，一般消費1%+精選加碼2.5%（來源：https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/future/67e63e69-defd-11f0-b50f-0050568c09e3）"
             },
@@ -3753,7 +3753,7 @@
               "targetType": "merchant",
               "pct": 3.5,
               "validFrom": "2026-01-01",
-              "validUntil": "2026-12-31",
+              "validUntil": "2027-06-30",
               "cap": "精選消費加碼合計每月上限NT$10,000街口幣",
               "note": "街口幣回饋（1元街口幣=新臺幣1元）；精選通路【Ｋ歌】，一般消費1%+精選加碼2.5%（來源：https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/future/67e63e69-defd-11f0-b50f-0050568c09e3）"
             },
@@ -3762,7 +3762,7 @@
               "targetType": "merchant",
               "pct": 3.5,
               "validFrom": "2026-01-01",
-              "validUntil": "2026-12-31",
+              "validUntil": "2027-06-30",
               "cap": "精選消費加碼合計每月上限NT$10,000街口幣",
               "note": "街口幣回饋（1元街口幣=新臺幣1元）；精選通路【Ｋ歌】，一般消費1%+精選加碼2.5%（來源：https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/future/67e63e69-defd-11f0-b50f-0050568c09e3）"
             }
